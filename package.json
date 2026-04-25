@@ -1,0 +1,12 @@
+{
+  "name": "ai-assistant-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "cd Backend && npm install && cd ../product-recommender && npm install && cd .. && npm install",
+    "start": "concurrently \"cd Backend && npm run dev\" \"cd product-recommender && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
